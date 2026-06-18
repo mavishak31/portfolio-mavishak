@@ -1,14 +1,36 @@
-import Image from 'next/image';
-import Navbar from '@/components/navbar/Navbar';
-import Hero from '@/components/hero/Hero';
+import Navbar from '@/components/Navbar';
+import Hero from '@/components/Hero';
+import RunningText from '@/components/RunningText';
+import About from '@/components/About';
+import Skills from '@/components/Skills';
+import Portfolio from '@/components/Portfolio';
+import Journey from '@/components/Journey';
+import Testimonials from '@/components/Testimonials';
+import FAQ from '@/components/FAQ';
+import Contact from '@/components/Contact';
 
 export default function Home() {
   return (
-    <div className='flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black'>
-      <main>
-        <Navbar />
-        <Hero />
-      </main>
-    </div>
+    <main className='relative min-h-screen overflow-hidden bg-black'>
+      <Navbar />
+
+      <Hero />
+
+      <RunningText />
+
+      <About />
+
+      <Skills />
+
+      <Portfolio />
+
+      <Journey />
+
+      <Testimonials />
+
+      <FAQ />
+
+      <Contact />
+    </main>
   );
 }
