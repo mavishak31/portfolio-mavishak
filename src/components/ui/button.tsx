@@ -41,6 +41,7 @@ const buttonVariants = cva(
   }
 )
 
+// Component Button reusable dengan variant dan size dari ShadCN style.
 function Button({
   className,
   variant = "default",
